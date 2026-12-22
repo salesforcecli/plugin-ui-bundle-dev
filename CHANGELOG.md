@@ -1,3 +1,9 @@
+## [1.2.6](https://github.com/salesforcecli/plugin-ui-bundle-dev/compare/1.2.5...1.2.6) (2026-12-22)
+
+### Bug Fixes
+
+- **deps:** bump path-to-regexp from 8.3.0 to 8.4.0 ([#43](https://github.com/salesforcecli/plugin-ui-bundle-dev/issues/43)) ([f5e94d9](https://github.com/salesforcecli/plugin-ui-bundle-dev/commit/f5e94d910e5e6611781797a0e5c49727755e1aa6))
+
 ## [1.2.5](https://github.com/salesforcecli/plugin-ui-bundle-dev/compare/1.2.4...1.2.5) (2026-10-14)
 
 ### Bug Fixes
